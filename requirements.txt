@@ -3,7 +3,7 @@ Pillow>=13.0.0
 customtkinter>=6.0.0
 plyer>=2.1.0
 requests>=2.34.2
-geopandas==1.2.0
+geopandas==1.2.1
 ttkbootstrap>=2.2.7
 contextily==1.7.1
 logging>=0.4.9.6
